@@ -10,6 +10,7 @@ public static void main(String[] args) {
   int precio = teclado.nextInt();
 
   System.out.println("Introduce un precio positivo: ");
-  
+
+ 
 }    
 }
