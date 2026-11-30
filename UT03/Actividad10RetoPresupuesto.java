@@ -30,6 +30,7 @@ public class Actividad10RetoPresupuesto {
         // Puedes cambiar las categorías por otras que te interesen.
 
 
+
         // ============================================================
         // PARTE 1. DATOS
         // ============================================================
@@ -39,6 +40,14 @@ public class Actividad10RetoPresupuesto {
         //
         // Utiliza valores inventados, no es necesario utilizar
         // información personal real.
+
+        double dineroDisponible = 50.25;
+        double gimnasio = 25.5;
+        double transporte = 95.87;
+        double telefono = 25.21;
+        double suscripciones = 24.95;
+        double salidas = 35.70;
+        double compras = 140.65;
 
 
 
@@ -53,6 +62,11 @@ public class Actividad10RetoPresupuesto {
         // - porcentaje del dinero inicial que has gastado.
         //
         // Piensa en qué operación necesitas para cada resultado.
+
+        double totalGastos = dineroDisponible+gimnasio+transporte+telefono+suscripciones+salidas+compras;
+        double dineroRestante = dineroDisponible -totalGastos;
+        double dineroInicial = (totalGastos / dineroDisponible) *100;
+
 
 
 
@@ -76,6 +90,15 @@ public class Actividad10RetoPresupuesto {
         //
         // Diseña tú la salida final.
 
+        System.out.println("MI PRESUPUESTO");
+        System.out.println("Dinero Disponible: " +dineroDisponible);
+        System.out.println("Gimnasio: " +gimnasio);
+        System.out.println("Transporte: " +transporte);
+
+        System.out.println("Total Gastos: " +totalGastos);
+        System.out.println("Dinero Restante: " +dineroRestante);
+        System.out.println("Porcentaje Gastado: " +dineroInicial);
+        
 
 
 

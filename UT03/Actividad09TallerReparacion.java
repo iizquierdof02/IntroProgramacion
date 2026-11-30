@@ -25,6 +25,7 @@ public class Actividad09TallerReparacion {
         // Calcula:
         // precioHora * horasTrabajo
 
+        double manoObra = precioHora * horasTrabajo;
 
         // ============================================================
         // PARTE 2. BASE
@@ -32,11 +33,16 @@ public class Actividad09TallerReparacion {
         // Calcula el precio antes de impuestos:
         // mano de obra + pieza
 
+        double base = manoObra + precioPieza;
+
+
 
         // ============================================================
         // PARTE 3. IVA
         // ============================================================
         // Calcula cuánto corresponde de IVA.
+
+        double iva = base * IVA;
 
 
         // ============================================================
@@ -44,6 +50,7 @@ public class Actividad09TallerReparacion {
         // ============================================================
         // Calcula el importe final.
 
+        double importeFinal = base *IVA;
 
         // ============================================================
         // PARTE 5. INFORME
@@ -60,6 +67,16 @@ public class Actividad09TallerReparacion {
         // TOTAL: ... €
         //
         // Comprueba los resultados manualmente o con calculadora.
+
+        System.out.println("TALLER SMR");
+        System.out.println("Cliente: " +cliente);
+        System.out.println("Equipo: " +equipo);
+        System.out.println("Reparacion: " +reparacion);
+        System.out.println("Mano de Obra: " +manoObra);
+        System.out.println("Pieza: " +precioPieza);
+        System.out.println("IVA: " +iva);
+        System.out.println("Total: " +importeFinal);
+        
 
     }
 }

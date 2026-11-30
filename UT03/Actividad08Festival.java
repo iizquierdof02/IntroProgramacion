@@ -24,11 +24,15 @@ public class Actividad08Festival {
         // ============================================================
         // Calcula el coste TOTAL de las entradas.
 
+        double costeTotalE = personas *precioEntrada;
+
 
         // ============================================================
         // PARTE 2
         // ============================================================
         // Calcula el coste TOTAL del alojamiento.
+
+        double costeTotalA = NOCHES *alojamientoNoche;
 
 
         // ============================================================
@@ -38,6 +42,8 @@ public class Actividad08Festival {
         //
         // Ten en cuenta:
         // personas, días y gasto diario por persona.
+        
+        double costeTotalG = (personas *dias *gastoComidaDia);
 
 
         // ============================================================
@@ -47,12 +53,15 @@ public class Actividad08Festival {
         //
         // entradas + alojamiento + comida + transporte
 
+        double presupuestoTotal = costeTotalE  + costeTotalA + costeTotalG +transporte; 
+
 
         // ============================================================
         // PARTE 5
         // ============================================================
         // Calcula el coste final por persona.
 
+        double costeFinal = presupuestoTotal / personas;
 
         // ============================================================
         // PARTE 6
@@ -71,6 +80,17 @@ public class Actividad08Festival {
         //
         // Cambia después los valores iniciales y comprueba
         // que todos los cálculos se actualizan.
+
+        System.out.println("Festival: " +festival);
+        System.out.println("Personas: " +personas);
+        System.out.println("Dias: " +dias);
+        System.out.println("Entradas: " +precioEntrada);
+        System.out.println("Alojamiento: " +alojamientoNoche);
+        System.out.println("Comida: " +costeTotalG);
+        System.out.println("Transporte: " +transporte);
+        System.out.println("Coste Total: " +presupuestoTotal);
+        System.out.println("Coste Final Persona: " +costeFinal);
+
 
     }
 }
