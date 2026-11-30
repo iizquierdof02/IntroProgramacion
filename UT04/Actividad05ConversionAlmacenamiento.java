@@ -5,21 +5,18 @@ public class Actividad05ConversionAlmacenamiento {
         
         Scanner teclado = new Scanner(System.in);
 
-        System.out.println("Introduce la capacidad de información:  ");
+        System.out.println("Introduce la capacidad de información en GB:  ");
         
         double gigabytes = teclado.nextDouble();
 
-        System.out.println("Introduce la capacidad en MB: ");
-        double megabytes = teclado.nextDouble();
+        double megabytes =  gigabytes*1024;
+        double kilobytes = gigabytes*1024;
 
-        System.out.println("Introduce la capacidad en KB:  ");
-        
-        double kilobytes = teclado.nextDouble();
 
-        double total =gigabytes*megabytes*kilobytes;
+    System.out.println("Capacidad GB: " +gigabytes  +  " Equivale a  MB: " + megabytes);
+    System.out.println("Capacidad GB: " +gigabytes +  " Equivale a KB: " +kilobytes);
 
-        System.out.println("La capacidad total es: " +total);
-        
+   teclado.close();
 
     }
 }

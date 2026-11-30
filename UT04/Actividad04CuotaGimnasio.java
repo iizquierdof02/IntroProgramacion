@@ -18,7 +18,7 @@ public class Actividad04CuotaGimnasio {
 
         double pagoTotal = (cuotaMensual*meses)+matricula;
 
-        System.out.println("El pago total es: " +pagoTotal + "Euros");
+        System.out.println("El pago total es: " +pagoTotal +  "Euros");
     
 
     teclado.close();
