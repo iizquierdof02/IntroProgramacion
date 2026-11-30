@@ -12,7 +12,12 @@ public class Act12DescargaSimulada {
         int memoria = 25;
 
         while (memoria >= 0 ) {
-            
+            if (memoria >= 25) {
+                System.out.println("Se han descargado 25 GB");
+
+            } else if (memoria ) {
+                
+            }
         }
     }
 }

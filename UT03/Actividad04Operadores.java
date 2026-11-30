@@ -9,6 +9,7 @@ public class Actividad04Operadores {
         // ============================================================
         // ACTIVIDAD 1. VOLUMEN DE ENTRENAMIENTO
         // ============================================================
+        /*
         int series = 4;
         int repeticiones = 10;
         double peso = 40.0;
@@ -22,10 +23,12 @@ public class Actividad04Operadores {
         //
         // Crea una variable volumen, realiza el cálculo y muéstralo.
 
+        */
 
         // ============================================================
         // ACTIVIDAD 2. PLAN DEL SÁBADO
         // ============================================================
+        /*
         int personas = 5;
         double entrada = 12.0;
         double cena = 45.0;
@@ -65,12 +68,23 @@ public class Actividad04Operadores {
         // Precio original: ...
         // Descuento: ...
         // Precio final: ...
-
+        */
 
         // ============================================================
         // ACTIVIDAD 4. MARCADOR
         // ============================================================
         int puntos = 1200;
+        
+        System.out.println("La puntuacion inicial es: " +puntos);
+        puntos+=250;
+
+        System.out.println("La puntacion es: " +puntos);
+
+        puntos-=100;
+
+        System.out.println("La puntuacion final es: " +puntos);
+
+
 
         // El jugador consigue 250 puntos más.
         // Actualiza la variable utilizando +=

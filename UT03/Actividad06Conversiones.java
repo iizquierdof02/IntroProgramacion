@@ -15,7 +15,7 @@ public class Actividad06Conversiones {
         int puntosTotales = 125;
         int partidas = 4;
 
-        double media = puntosTotales / partidas;
+        double media = (double) puntosTotales / partidas;
 
         System.out.println("Media: " + media);
 
@@ -33,6 +33,10 @@ public class Actividad06Conversiones {
         int cuenta = 87;
         int amigos = 4;
 
+        double persona = (double) cuenta/amigos;
+        System.out.println("Cuenta por persona: " +persona);
+
+
         // Calcula cuánto corresponde a cada persona.
         //
         // Queremos conservar los decimales.
@@ -43,6 +47,12 @@ public class Actividad06Conversiones {
         // ACTIVIDAD 3. TEMPERATURA
         // ============================================================
         double temperatura = 27.9;
+        
+        int temperatura1 = (int) temperatura;
+
+        System.out.println("La temperatura inicial es: " +temperatura);
+        System.out.println("La temperactura modificada es: " +temperatura1);
+
 
         // Crea una variable entera que almacene temperatura
         // utilizando casting.
@@ -58,6 +68,11 @@ public class Actividad06Conversiones {
         // ============================================================
         int partidasJugadas = 25;
         int partidasGanadas = 16;
+
+        double victorias = (double) partidasGanadas / partidasJugadas *100;
+
+        System.out.println("El resultado de victorias es: " +victorias);
+        
 
         // Calcula el porcentaje de victorias:
         //

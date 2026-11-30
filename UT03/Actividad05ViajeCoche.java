@@ -34,6 +34,7 @@ public class Actividad05ViajeCoche {
         // ============================================================
         // Utiliza los litros calculados anteriormente y precioLitro
         // para obtener el coste total del combustible.
+        
         double costeCombustible = consumoTotal * precioLitro;
 
         System.out.println("El coste del combustible es:"+costeCombustible +  " euros ");
