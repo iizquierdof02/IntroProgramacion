@@ -1,26 +1,31 @@
 package UT05;
+
 import java.util.Scanner;
+
 public class Actividad06EspacioDisco {
+
     public static void main(String[] args) {
         
         Scanner teclado = new Scanner(System.in);
-    
-        System.out.println("Escribe el porcentaje libre del disco: ");
 
-       double porcentaje = teclado.nextDouble();
+        System.out.println("Introduce el porcentaje libre del disco: ");
 
-        if (porcentaje < 0.0 || porcentaje > 100) {
-            System.out.println("Valor fuera de rango");
-        }
-        if (porcentaje < 10.0) {
-            System.out.println("Estado: Crítico");
+        double espacioLibre = teclado.nextDouble();
+
+        if ((espacioLibre < 0.0 || espacioLibre > 100)) {
+            System.out.println("Error. Valor fuera de rango tiene que estar entre 0 y 100");
+
+        }  if (espacioLibre <= 10) {
+            System.out.println("Estado Crtitico");
+
+        } else if (espacioLibre >= 10 && espacioLibre<= 25) {
+
+            System.out.println("Estado Bajo");
 
             
-        } else if (porcentaje >= 10 && porcentaje <= 25 ) {
-            System.out.println("Estado: Bajo");
-
-        }  
+        } else {
+            System.out.println("Estado Correcto");
+        }
         teclado.close();
-              
     }
 }
